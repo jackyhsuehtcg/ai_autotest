@@ -1,0 +1,10 @@
+# Core dependencies
+mcp-use
+langchain-openai
+langchain-ollama
+langchain-core
+langchain-google-genai
+langchain-anthropic
+
+# Standard library modules (not needed in requirements.txt):
+# asyncio, json, re, sys, os, time, argparse, subprocess, datetime, pathlib
